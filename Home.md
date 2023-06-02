@@ -3,7 +3,7 @@ Blok tech front-end development wiki
 
 
 
-## API
+## Third party API
 kanye west api 
 
 ## Web-API
@@ -16,16 +16,9 @@ De volgende api heb ik gebruikt:
 
 ## Schetsen 
 
-## MoSCoW
-
-### Must have 
-
-### Should have 
-
-### Could have 
 
 
-### Would have 
+
 
 
 ## Javascript disabled 
