@@ -1,1 +1,4 @@
-kanye
+# Uitleg
+Voor het vak frontend development kregen wij de opdracht om een applicatie te maken, waar we de kernconcepten van JavaScript verbeteren en leren hoe we interfaces geleidelijk kunnen verbeteren met voornamelijk JavaScript. Wij moeten meerdere frontend-componenten ontwerpen en bouwen met behulp van client-side JavaScript. Hiervoor moeten wij een third party api kunnen fetchen en ook web api's kunnen gebruiken (progressive enhancement).
+
+Ik heb een Kanye West random quotes applicatie gemaakt, hiervoor heb ik de third party API [Kanye West api](https://kanye.rest/) gekozen. De Kanye West api weergeeft de verschillende uitspraken van Kanye west.Ik vind sommige uitspraken/ quotes van Kanye West hilarisch, hij zegt echt soms bs 😂 Ik zag dat er een gratis API was van de Kanye West quotes, dus ik dacht dat dit perfect zou zijn om te implementeren in mijn applicatie voor FED-2
