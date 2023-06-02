@@ -52,16 +52,11 @@ Hiervoor gebruik ik mijn keyboard api. De quotes kunnen gekopieerd worden met AL
 ```
 
 # Toepassing window: online event
+Wat als gebruiker in de trein zit en die onder tunnel gaat, dus het wordt steeds geswitch van online naar offline. 
+Hierdoor kan de gebruiker geen quotes genereren, omdat ze geen verbinding hebben. Hoe geef ik dit weer aan de gebruiker (progressive enhancement)?
 
+Hiervoor gebruik ik het window: online event, door dit kan ik vanuit mijn javascript bekijken als de gebruiker wel of geen verbinding heeft. 
 
-
-
-```html
-<div id="offlineMessage" style="display: none;">
-        <h2>You are offline</h2>
-        <p>Please check your internet connection.</p>
-      </div>
-```
 
 ```javascript
 
@@ -75,6 +70,16 @@ Hiervoor gebruik ik mijn keyboard api. De quotes kunnen gekopieerd worden met AL
 
 
 # Toepassing window: offline event
+Als de gebruiker offline is, zit de gebruiker dit bericht "You are offline" "Please check your internet connection."
+Wanneer de gebruiker weer wifi heeft, verdwijnt dit bericht. 
+
+```html
+<div id="offlineMessage" style="display: none;">
+        <h2>You are offline</h2>
+        <p>Please check your internet connection.</p>
+      </div>
+```
+
 
 
 ```javascript
