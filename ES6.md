@@ -32,7 +32,9 @@ function showMessage(messageText) {
 
 3. String interpolatie:
 
-Hier maak ik gebruik van string interpolatie wanneer je de ontvangen quote bijwerkt in de `quoteText`-tekst. In plaats van omslachtig concatenatiegedoe, kun je gewoon de quote invoegen met behulp van `${data.quote}`. 
+In de showMessage-functie wordt string interpolatie gebruikt om de waarde van messageText in te voegen in de innerText van het message-element.
+
+Hier is de code te zien
 
 ```javascript 
 function showMessage(messageText) {
@@ -50,7 +52,7 @@ function showMessage(messageText) {
 
 
 4. Async/await:
-   Hier wordt het spannend! Je maakt gebruik van de moderne `async` en `await` keywords in de `getRandomQuote`-functie. Dit maakt het mogelijk om asynchrone code op een meer synchrone en begrijpelijke manier te schrijven. Je wacht gewoon op de voltooiing van de fetch-aanroep met `await`, en je krijgt het resultaat van de promise zonder gedoe met callbacks. 
+Ik maakt gebruik van de moderne `async` en `await` keywords in de `getRandomQuote`-functie. Dit maakt het mogelijk om asynchrone code op een meer synchrone en begrijpelijke manier te schrijven. Je wacht gewoon op de voltooiing van de fetch-aanroep met `await`, en je krijgt het resultaat van de promise zonder gedoe met callbacks. 
 
 ```javascript 
 
