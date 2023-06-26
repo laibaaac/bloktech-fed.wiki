@@ -1,7 +1,9 @@
 ES6 is een coole update van JavaScript die allerlei handige features toevoegt om je code efficiënter en leesbaarder te maken. Hierbij geef ik een paar voorbeelden hoe ik ES6 in mijn code heb geinteregeerd. 
 
 1. Variabele declaraties met "const" en "let":
-   In mijn code zie je een paar variablen gedeclareerd met behulp van `const`. Dit is een ES6-functie waarmee je variabelen kunt declareren met meer precisie en flexibiliteit.
+
+
+In mijn code zie je een paar variablen gedeclareerd met behulp van `const`. Dit is een ES6-functie waarmee je variabelen kunt declareren met meer precisie en flexibiliteit.
 
 ```javascript
 const quoteBtn = document.getElementById('quoteBtn');
@@ -13,7 +15,10 @@ const offlineMessage = document.getElementById('offlineMessage');
 ```
 
 2. Arrow functions:
-  Door middel van arrow functions kan je de syntax veel korter maken en geeft je de mogelijkheid om het `this`-context op een slimme manier te binden.
+
+
+
+Door middel van arrow functions kan je de syntax veel korter maken en geeft je de mogelijkheid om het `this`-context op een slimme manier te binden.
 Ik heb ook de arrow function toegepast in mijn code, hier is een voorbeeld
 
 ```javascript
