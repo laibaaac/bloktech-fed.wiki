@@ -4,7 +4,8 @@
 - [Functionaliteiten](https://github.com/laibaaac/bloktech-fed/wiki/Functionaliteiten)
 - [MoSCoW](https://github.com/laibaaac/bloktech-fed/wiki/MoSCoW)
 - [Progressive enhancement](https://github.com/laibaaac/bloktech-fed/wiki/Progressive-enhancement)
-
+- [Coding agreements]()
+- [ES6]()
 
 
 
