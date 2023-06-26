@@ -85,5 +85,3 @@ async function getRandomQuote() {
 }
 
 ```
-
-Dit zijn maar een paar voorbeelden van hoe je ES6 hebt geïntegreerd in je code. Er zijn nog veel meer coole features, zoals classes, modules, destructuring, en nog veel meer. Het gebruik van ES6 maakt je code niet alleen cooler, maar ook makkelijker te onderhouden en te begrijpen. Keep up the good work met het implementeren van ES6 in je code! 🚀
